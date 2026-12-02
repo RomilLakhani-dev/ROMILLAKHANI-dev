@@ -114,5 +114,5 @@ Software developer with experience building full-stack backend APIs, JavaFX desk
 ---
 
 ## 📫 Contact
-- **Email:** rlkslakhani10@gmail.com
+- **Email:** rkslakhani10@gmail.com
 - **LinkedIn:** [linkedin.com/in/romil-lakhani-7b7196226](https://linkedin.com/in/romil-lakhani)
